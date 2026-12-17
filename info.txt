@@ -1,0 +1,5 @@
+# x0 browser info
+
+as of decemeebr 16 2026 this browser was built in version beta 0.01A, 
+
+list of features consist of ..
